@@ -21,4 +21,4 @@ mkdir -p /export/doocs/server/mo_synm_server
 ln -sfn /usr/bin/doocs-generic-chimeratk-server02 /export/doocs/server/mo_synm_server/mo_synm_server
 
 # generate and/or update configuration files. Server will be stopped, added to watchdog and started again inside this script
-/usr/share/ConfigGenerator-mo-synm3000-server-#epochdashversion#/configureThisHost.sh synm3000
+/usr/share/ConfigGenerator-mo-synm3000-server-config-#epochdashversion#/configureThisHost.sh synm3000
