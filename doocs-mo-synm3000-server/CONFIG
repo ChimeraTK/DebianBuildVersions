@@ -1,0 +1,15 @@
+SourceURI: https://gitlab.desy.de/msk-sw/low-level-radio-frequency/master-oscillator/mo3000/synm3000-server-config.git
+Maintainer: Martin Killenberg <martin.killenberg@desy.de>
+Section: net
+License: desy_internal
+Target-repositories: intern
+
+Has-packages: extra
+
+Dependencies: config-generator-scripts
+Dependencies-extra: git, python3, python3-mako, config-generator-scripts#dependency-epochdashversion-config-generator-scripts#, doocs-generic-chimeratk-server02, doocs-watchdog-server
+
+Package-name-extra: doocs-mo-synm3000-server#debversion#
+Override-auto-configure-flags: -DConfigGenerator_DIR=/usr/share/ConfigGenerator#dependency-epochversion-config-generator-scripts#
+
+Description-extra: Configuration for DOOCS ChimeraTK generic server for the 3 GHz MO synthesizer module
